@@ -1,0 +1,14 @@
+/Users/enfantriche/VendingApp/bin/Debug/net9.0/VendingApp
+/Users/enfantriche/VendingApp/bin/Debug/net9.0/VendingApp.deps.json
+/Users/enfantriche/VendingApp/bin/Debug/net9.0/VendingApp.runtimeconfig.json
+/Users/enfantriche/VendingApp/bin/Debug/net9.0/VendingApp.dll
+/Users/enfantriche/VendingApp/bin/Debug/net9.0/VendingApp.pdb
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.AssemblyInfoInputs.cache
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.AssemblyInfo.cs
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.csproj.CoreCompileInputs.cache
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.dll
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/refint/VendingApp.dll
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.pdb
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/VendingApp.genruntimeconfig.cache
+/Users/enfantriche/VendingApp/obj/Debug/net9.0/ref/VendingApp.dll
